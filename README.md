@@ -1,4 +1,4 @@
-# TLScoat
+# 🧥 TLScoat
 
 **Wear a browser's TLS handshake. Walk past the bot wall.**
 
